@@ -1,0 +1,28 @@
+Projeto preparado para deploy na Vercel.
+
+Suba para o Git apenas estes arquivos principais:
+- src/
+- public/
+- package.json
+- package-lock.json
+- vite.config.ts
+- tsconfig*.json
+- tailwind.config.ts
+- postcss.config.js
+- eslint.config.js
+- components.json
+- index.html
+- .gitignore
+- README.md
+
+Não suba:
+- node_modules/
+- dist/
+- .git/
+- .env
+- bun.lock
+- bun.lockb
+
+Na Vercel:
+- Build Command: npm run build
+- Output Directory: dist
